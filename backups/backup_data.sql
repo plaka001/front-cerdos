@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict u9eKgCpOBog2APidDq7BL0b5yc2IFXxrcF3M21dnpacsM39yMZn7lbYkqZbHnIK
+\restrict 1UbZ1u6A5gxeUIp2HThac8dEDxdqjSJair2q2QxpvSdRsvXHEYBNbIJkQ1J4r5e
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12 (Ubuntu 17.12-1.pgdg24.04+1)
@@ -1019,5 +1019,5 @@ SELECT pg_catalog.setval('public.salidas_insumos_id_seq', 131, true);
 -- PostgreSQL database dump complete
 --
 
-\unrestrict u9eKgCpOBog2APidDq7BL0b5yc2IFXxrcF3M21dnpacsM39yMZn7lbYkqZbHnIK
+\unrestrict 1UbZ1u6A5gxeUIp2HThac8dEDxdqjSJair2q2QxpvSdRsvXHEYBNbIJkQ1J4r5e
 
